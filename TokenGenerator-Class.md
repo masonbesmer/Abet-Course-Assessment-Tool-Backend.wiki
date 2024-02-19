@@ -14,4 +14,4 @@ The primary function of this is to generate a token from a string EUID and A lis
 ### Functions
     Public:
      TokenGenerator(Configuration) - sets the security key from the configuration
-     GenerateToken(EUID, Roles) - Takes the EUID and Roles to configure them into a string
+     GenerateToken(EUID, Roles) - Takes the EUID and Roles to configure them into a completed security token then returns a string
