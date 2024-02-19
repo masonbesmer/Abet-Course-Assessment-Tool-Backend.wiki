@@ -1,7 +1,8 @@
 Welcome to the Abet-Course-Assessment-Tool-Backend Wiki!
 
 ## Authentication
-    ILap.cs
+[ILap](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki/ILap.CS)
+
     ItokenGenerator
     Ldap
     RoleTypes
