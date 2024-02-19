@@ -3,10 +3,13 @@ Welcome to the Abet-Course-Assessment-Tool-Backend Wiki!
 ## Authentication
 [ILap](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki/ILap.CS)
 
-    ItokenGenerator
-    Ldap
-    RoleTypes
-    TokenGenerator
+[ItokenGenerator](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki/ItokenGenerator)
+
+[Idap](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki/Ldap)    
+
+[RoleTypes](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki/RoleType)
+
+[TokenGenerator](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki/TokenGenerator-Class)
 
 ## Controllers
    Authentication
