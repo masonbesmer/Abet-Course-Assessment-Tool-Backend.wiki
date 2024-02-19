@@ -1,4 +1,4 @@
-# RoleType
+RoleType
 
 [Home](https://github.com/masonbesmer/Abet-Course-Assessment-Tool-Backend/wiki)
 
