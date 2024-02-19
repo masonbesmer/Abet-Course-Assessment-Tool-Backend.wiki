@@ -1,0 +1,13 @@
+# ILap.CS
+
+## Functionality
+This an interface used to store info like a successful login, if an error occurs, the associated error message, and a validation credentials function.
+
+## Variables & Functions
+### Variables
+   bool LoginSuccessful
+   bool InternalErrorOccurred
+   string ErrorMessage
+
+### Functions
+   ValidateCredentials
