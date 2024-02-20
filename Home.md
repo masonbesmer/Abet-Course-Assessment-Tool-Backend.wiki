@@ -13,17 +13,29 @@ Welcome to the Abet-Course-Assessment-Tool-Backend Wiki!
 
 ## Controllers
    Authentication
+
    CourseControler
+
    CoursOutcomeControler
+
    GradeControler
+
    MajorController
+
    MajorOutcomeControler
+
    ReportControler
+
    RoleControler
+
    SectionControler
+
    SemesterControler
+
    StudentOutcomesCompletedControler
+   
    SurveyControler
+   
    UserControler
 
 ## Data
