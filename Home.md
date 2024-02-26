@@ -40,15 +40,22 @@ Welcome to the Abet-Course-Assessment-Tool-Backend Wiki!
 
 ## Data
    ABETDBContext
+   
    DataBase
    
 ## EFModels
    AxiosRequest
-   Course
+   
+Course
+
    CourseOutcome
+
    Grade
+
    Major
+
    MajorOutcome
+
    Question
    Role
    Section
